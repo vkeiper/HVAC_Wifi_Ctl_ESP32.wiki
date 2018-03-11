@@ -19,69 +19,46 @@
 		        7. Lock load resistor operation for period of time
 		
 - [ ] 2. Scale ADCs
-         1. Battery Voltage
-            1. Data 0V to full scale volts
-            2. NA because analog battery controller disconnects battery <40V
+  1. Battery Voltage
+     1. Data 0V to full scale volts
+     2. NA because analog battery controller disconnects battery <40V
 
-Meter |  ADC  | Vbat
------ | ----- | -----
-0.0 | NA | NA
-1 | NA | NA
-10 | NA | NA
-20 | NA | NA
-30 | NA | NA
-40 | 2787 | 40.1
-50.02 | 3489 | 50.1
-58.9 | 4095 | 58.9
-60 | 4095 | 58.9
+     Meter |  ADC  | Vbat
+     ----- | ----- | -----
+     0.0 | NA | NA
+     1 | NA | NA
+     10 | NA | NA
+     20 | NA | NA
+     30 | NA | NA
+     40 | 2787 | 40.1
+     50.02 | 3489 | 50.1
+     58.9 | 4095 | 58.9
+     60 | 4095 | 58.9
 
-	 2. Battery Discharge Current
-	    1. Data 0A to 45A
-	       1. 130-135bits on ADC pin with no load
-	       2. Added code to apply scaled offset based on amount of current
-	       				a) Logic, ADC value on Idchg pin is stored when BAT FET is off
+    1. Battery Discharge Current
+     1. Data 0A to 45A
+	1. 130-135bits on ADC pin with no load
+	2. Added code to apply scaled offset based on amount of current
+	   1. Logic, ADC value on Idchg pin is stored when BAT FET is off
 						i) <1000 bits use 100% offset applied
 						ii) >1000 && <1547 50% offset applied
 						iii) >1547 && <2547 0% offset applied
 						iv) >2547 && <3547 50% offset applied
 						v) >3547 100% offset applied
-Set
-Load
-ADC
-Idchg
-0
-0.0
-133
-.1
-1
-0.9
-221
-1.1
-10
-9.9
-998
-9.6
-20
-19.99
-1911
-21.1
-30
-29.99
-2822
-30.5
-40
-39.99
-3727
-39.8
-43.5
-43.4
-4042
-43.3
-45
-45
-4095
-43.9
-		c. Temperature (NTC sensor)  **Self heating from microcontroller in play, must reloacate
+Set |  Load | ADC | Idchg
+--- | ----- | --- | ------
+0 | 0.0 | 133 | .1
+1 | 0.9 | 221 | 1.1
+10 | 9.9 | 998 | 9.6
+20 | 19.99 | 1911 | 21.1
+30 | 29.99 | 2822 | 30.5
+40 | 39.99 | 3727 | 39.8
+43.5 | 43.4 | 4042 | 43.3
+45 | 45 | 4095 | 43.9
+***
+
+		
+c. Temperature (NTC sensor)  **Self heating from microcontroller in play, must relocate
 			i. Same sensor and code used in LQB
 			ii. At ambient 22-25C measured
 			
