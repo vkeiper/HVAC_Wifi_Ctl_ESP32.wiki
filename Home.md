@@ -1,4 +1,4 @@
-1. Battery FET operation
+- [ ] 1. Battery FET operation
    1. ON when "1" sent
    1. OFF when "0" sent
    1. OFF when CANbus timeout (5 seconds)
