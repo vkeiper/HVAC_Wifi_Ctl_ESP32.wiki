@@ -1,7 +1,7 @@
 1. Battery FET operation
-   2. ON when "1" sent
-   2. OFF when "0" sent
-   2. OFF when CANbus timeout (5 seconds)
+   1. ON when "1" sent
+   1. OFF when "0" sent
+   1. OFF when CANbus timeout (5 seconds)
 		
 - [ ] 1. Load Resistor operation
          2. Load resistor is switch into circuit 5A for duration selected and then turns off.
