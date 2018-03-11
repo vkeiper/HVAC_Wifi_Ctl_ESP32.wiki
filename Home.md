@@ -9,11 +9,11 @@
    - [ ] 3. OFF when "0" sent
    - [ ] 4. Default time 200mS
       - [ ] 3. ON pulse duration +/-10mS of Duration requested in mS
-	     > Actually was +1.4mS max
-         2. Future features to be added after essentials
-            3. Custom Test duration (Bytes 2/3 in 0x201 1mS/bit min 100-max 65000)
-               4. Send 100,200,1000,2000,5000 measure pulses within +/-10mS
-               4. Lockout load resistor operation if Battery FET is on
+	     > Actual was +1.4mS max
+   - [ ] 5. Future features to be added after essentials
+            1. Custom Test duration (Bytes 2/3 in 0x201 1mS/bit min 100-max 65000)
+               1. Send 100,200,1000,2000,5000 measure pulses within +/-10mS
+               1. Lockout load resistor operation if Battery FET is on
 	          5. Set lockout bit in 0x200 CANbus test report 
 	             6. Cool down period
 		        7. Lock load resistor operation for period of time
