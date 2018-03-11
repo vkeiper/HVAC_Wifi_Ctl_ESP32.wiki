@@ -23,7 +23,7 @@
             1. Data 0V to full scale volts
             2. NA because analog battery controller disconnects battery <40V
 Meter | ADC | Vbat
--------------------
+------|-----|------
 0.0 | NA | NA
 1 | NA | NA
 10 | NA | NA
