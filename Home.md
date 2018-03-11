@@ -36,15 +36,15 @@
      60 | 4095 | 58.9
 
     1. Battery Discharge Current
-      1. Data 0A to 45A
-         1. 130-135bits on ADC pin with no load
-         2. Added code to apply scaled offset based on amount of current
-            1. Logic, ADC value on Idchg pin is stored when BAT FET is off
-               1. <1000 bits use 100% offset applied
-               2. >1000 && <1547 50% offset applied
-               3. >1547 && <2547 0% offset applied
-               4. >2547 && <3547 50% offset applied
-               5. >3547 100% offset applied
+       1. Data 0A to 45A
+          1. 130-135bits on ADC pin with no load
+          2. Added code to apply scaled offset based on amount of current
+             1. Logic, ADC value on Idchg pin is stored when BAT FET is off
+                1. .<1000 bits use 100% offset applied
+                2. .>1000 && <1547 50% offset applied
+                3. .>1547 && <2547 0% offset applied
+                4. .>2547 && <3547 50% offset applied
+                5. .>3547 100% offset applied
 
      Set |  Load | ADC | Idchg
      --- | ----- | --- | ------
