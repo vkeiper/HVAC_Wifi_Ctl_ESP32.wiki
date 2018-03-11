@@ -22,8 +22,9 @@
          1. Battery Voltage
             1. Data 0V to full scale volts
             2. NA because analog battery controller disconnects battery <40V
-Meter | ADC | Vbat
-------|-----|------
+
+Meter |  ADC  | Vbat
+----- | ----- | -----
 0.0 | NA | NA
 1 | NA | NA
 10 | NA | NA
@@ -33,6 +34,7 @@ Meter | ADC | Vbat
 50.02 | 3489 | 50.1
 58.9 | 4095 | 58.9
 60 | 4095 | 58.9
+
 	 2. Battery Discharge Current
 	    1. Data 0A to 45A
 	       1. 130-135bits on ADC pin with no load
