@@ -1,25 +1,25 @@
 - [ ] 1. Battery FET operation
-   2. ON when "1" sent
-   2. OFF when "0" sent
-   2. OFF when CANbus timeout (5 seconds)
+         2. ON when "1" sent
+         2. OFF when "0" sent
+         2. OFF when CANbus timeout (5 seconds)
 		
 - [ ] 1. Load Resistor operation
-   2. Load resistor is switch into circuit 5A for duration selected and then turns off.
-   2. ON when "1" sent
-   2. OFF when "0" sent
-   2. Default time 200mS
-      3. ON pulse duration +/-10mS of Duration requested in mS
-	 4. Actually was +1.4mS max
-   2. Future features to be added after essentials
-      3. Custom Test duration (Bytes 2/3 in 0x201 1mS/bit min 100-max 65000)
-         4. Send 100,200,1000,2000,5000 measure pulses within +/-10mS
-         4. Lockout load resistor operation if Battery FET is on
-	    5. Set lockout bit in 0x200 CANbus test report 
-	       6. Cool down period
-		  7. Lock load resistor operation for period of time
+         2. Load resistor is switch into circuit 5A for duration selected and then turns off.
+         2. ON when "1" sent
+         2. OFF when "0" sent
+         2. Default time 200mS
+            3. ON pulse duration +/-10mS of Duration requested in mS
+	       4. Actually was +1.4mS max
+         2. Future features to be added after essentials
+            3. Custom Test duration (Bytes 2/3 in 0x201 1mS/bit min 100-max 65000)
+               4. Send 100,200,1000,2000,5000 measure pulses within +/-10mS
+               4. Lockout load resistor operation if Battery FET is on
+	          5. Set lockout bit in 0x200 CANbus test report 
+	             6. Cool down period
+		        7. Lock load resistor operation for period of time
 		
 - [ ] 1. Scale ADCs
-   2. Battery Voltage
+         2. Battery Voltage
       3. Data 0V to full scale volts
       3. NA because analog battery controller disconnects battery <40V
 Meter
