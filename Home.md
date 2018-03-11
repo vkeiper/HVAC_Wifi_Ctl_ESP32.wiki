@@ -22,42 +22,22 @@
          1. Battery Voltage
             1. Data 0V to full scale volts
             2. NA because analog battery controller disconnects battery <40V
-Meter
-ADC
-Vbat
-0.0
-NA
-NA
-1
-NA
-NA
-10
-NA
-NA
-20
-NA
-NA
-30
-NA
-NA
-40
-2787
-40.1
-50.02
-3489
-50.1
-58.9
-4095
-58.9
-60
-4095
-58.9
-			iii. 
-		b. Battery Discharge Current
-			i. Data 0A to 45A
-				1) 130-135bits on ADC pin with no load
-				2) Added code to apply scaled offset based on amount of current
-					a) Logic, ADC value on Idchg pin is stored when BAT FET is off
+Meter | ADC | Vbat
+-------------------
+0.0 | NA | NA
+1 | NA | NA
+10 | NA | NA
+20 | NA | NA
+30 | NA | NA
+40 | 2787 | 40.1
+50.02 | 3489 | 50.1
+58.9 | 4095 | 58.9
+60 | 4095 | 58.9
+	 2. Battery Discharge Current
+	    1. Data 0A to 45A
+	       1. 130-135bits on ADC pin with no load
+	       2. Added code to apply scaled offset based on amount of current
+	       				a) Logic, ADC value on Idchg pin is stored when BAT FET is off
 						i) <1000 bits use 100% offset applied
 						ii) >1000 && <1547 50% offset applied
 						iii) >1547 && <2547 0% offset applied
