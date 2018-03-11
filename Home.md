@@ -3,7 +3,7 @@
    - [ ] 2. OFF when "0" sent
    - [ ] 3. OFF when CANbus timeout (5 seconds)
 		
-- [ ] 1. Load Resistor operation
+- [ ] 2. Load Resistor operation
    - [ ] 1. Load resistor is switch into circuit 5A for duration selected and then turns off.
    - [ ] 2. ON when "1" sent
    - [ ] 3. OFF when "0" sent
@@ -18,10 +18,10 @@
 	             6. Cool down period
 		        7. Lock load resistor operation for period of time
 		
-- [ ] 1. Scale ADCs
-         2. Battery Voltage
-      3. Data 0V to full scale volts
-      3. NA because analog battery controller disconnects battery <40V
+- [ ] 2. Scale ADCs
+         1. Battery Voltage
+            1. Data 0V to full scale volts
+            2. NA because analog battery controller disconnects battery <40V
 Meter
 ADC
 Vbat
