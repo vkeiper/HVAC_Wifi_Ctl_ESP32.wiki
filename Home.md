@@ -9,7 +9,7 @@
    - [ ] 3. OFF when "0" sent
    - [ ] 4. Default time 200mS
       - [ ] 3. ON pulse duration +/-10mS of Duration requested in mS
-	     > 4. Actually was +1.4mS max
+	     > Actually was +1.4mS max
          2. Future features to be added after essentials
             3. Custom Test duration (Bytes 2/3 in 0x201 1mS/bit min 100-max 65000)
                4. Send 100,200,1000,2000,5000 measure pulses within +/-10mS
