@@ -1,13 +1,13 @@
 - [ ] 1. Battery FET operation
    - [ ] 1. ON when "1" sent
-   - [ ] 1. OFF when "0" sent
-   - [ ] 1. OFF when CANbus timeout (5 seconds)
+   - [ ] 2. OFF when "0" sent
+   - [ ] 3. OFF when CANbus timeout (5 seconds)
 		
 - [ ] 1. Load Resistor operation
-         2. Load resistor is switch into circuit 5A for duration selected and then turns off.
-         2. ON when "1" sent
-         2. OFF when "0" sent
-         2. Default time 200mS
+   - [ ] 1. Load resistor is switch into circuit 5A for duration selected and then turns off.
+   - [ ] 2. ON when "1" sent
+   - [ ] 3. OFF when "0" sent
+   - [ ] 4. Default time 200mS
             3. ON pulse duration +/-10mS of Duration requested in mS
 	       4. Actually was +1.4mS max
          2. Future features to be added after essentials
